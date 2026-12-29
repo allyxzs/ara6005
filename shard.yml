@@ -1,0 +1,10 @@
+name: ara6005
+version: 0.1.0
+authors:
+  - allyxzs
+description: "My Neighborhood Curator — Collection of old and new neighborhood photos (ARA 6005, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6005:
+    main: src/main.cr
