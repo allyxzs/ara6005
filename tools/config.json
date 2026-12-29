@@ -1,0 +1,33 @@
+{
+ "n": 6005,
+ "name": "My Neighborhood Curator",
+ "function": "Collection of old and new neighborhood photos",
+ "palette": "#64dfdf",
+ "layout": "field",
+ "port": 60050,
+ "defaults": [
+  70.0,
+  17.5,
+  2.0,
+  6.0
+ ],
+ "result": [
+  52.5,
+  8.75,
+  29.5,
+  25.0
+ ],
+ "inputs": [
+  "Entries to rank (neighborhood landmarks)",
+  "Already ranked",
+  "Ranked per week",
+  "Weeks of curation"
+ ],
+ "outputs": [
+  "Still to rank",
+  "Needed per week",
+  "Projected ranked",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M18 92 V44 l20-14 20 14 v48 M62 92 V34 l20-12 20 12 v58 M10 92 h100\" fill=\"none\" stroke=\"#64dfdf\" stroke-width=\"6\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"62\" r=\"4\" fill=\"#64dfdf\"/><circle cx=\"82\" cy=\"54\" r=\"4\" fill=\"#64dfdf\"/></svg>"
+}
